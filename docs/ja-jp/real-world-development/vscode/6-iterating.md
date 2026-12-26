@@ -64,16 +64,16 @@ IDE 内でエージェントと反復的に作業することもスキルの 1 �
 
 ## 振り返りと次のステップ
 
-これで必須の VS Code コースは終了です。ここでワークショップを完了して構いません。
+これで必須の VS Code harness は終了です。ワークショップをここで完了できます。
 
-Copilot のエージェント機能について視野を広げたい場合は、ほかのコースで、異なる操作環境から関連するシナリオに取り組めます。
+Copilot の agent 機能について視野を広げたい場合は、異なる操作環境で関連するシナリオに取り組むほかの harness もあります。
 
-- 💻 **[CLI コース](../../cli/)** — Copilot CLI を使ってターミナルから同様の流れに取り組みます。プランモード、エージェントスキル、カスタムエージェント、`/share`、`/context`、`/delegate` などのスラッシュコマンドを扱います。
-- ☁️ **[クラウドエージェントコース](../../cloud/)** — クラウドエージェントへの Issue の割り当て、エージェントページでのセッションの監視、プルリクエストでの非同期の反復作業に重点を置きます。
+- 💻 **[CLI harness](../../cli/)** — Plan と Autopilot mode、skill、custom QA agent、Playwright MCP、Agent Merge、context-aware handoff を使い、ターミナルからレビュー済みの変更を 2 つ届けます。
+- ☁️ **[Cloud agent harness](../../cloud/)** — cloud agent への issue の割り当て、agents page での session の監視、pull request での非同期の反復に重点を置きます。
 
-ここで始めた作業をさらに発展させることもできます。[awesome-copilot][awesome-copilot] には、自分のプロジェクトに応用できる指示ファイル、カスタムエージェント、スキルが豊富にあります。
+ここで始めた作業を発展させるには、自分の project に応用できる instruction file、custom agent、skill が集まった [awesome-copilot][awesome-copilot] を参照してください。
 
-省略可能な拡張演習である[省略可能: Foundry を組み込む][exercise-7]では、VS Code と Microsoft Foundry Toolkit を使ってモデルを準備し、Backer Concierge をデプロイしてサイトに接続します。
+省略可能な[Foundry を組み込む][exercise-7]拡張演習では、VS Code と Microsoft Foundry Toolkit を使って model を準備し、Backer Concierge を deploy してサイトに接続します。
 
 ## リソース
 
